@@ -12,3 +12,15 @@ TimescaleDB and a C++ REST backend.
 | [air-node](https://github.com/wakelanaka-airlog/air-node) | ESP32 firmware for the SCD41 sensor (CO₂, temperature, humidity) |
 | [soil-node](https://github.com/wakelanaka-airlog/soil-node) | ESP32 firmware for soil moisture sensing |
 | [hub](https://github.com/wakelanaka-airlog/hub) | MQTT broker, TimescaleDB, REST API |
+
+
+
+## Screenshots
+
+**Dashboard** shows one tile per climate station with temperature, CO₂, humidity and online status.
+
+![Dashboard](img/Airlog_dashboard.png)
+
+**History** opens when you tap a tile. It shows a 24H/7D/30D chart per metric with min, max and average.
+
+![History](img/Airlog_history.png)
