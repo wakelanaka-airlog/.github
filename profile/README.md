@@ -23,4 +23,6 @@ TimescaleDB and a C++ REST backend.
 
 **History** opens when you tap a tile. It shows a 24H/7D/30D chart per metric with min, max and average.
 
-![History](img/Airlog_history.png)
+![History_Co2](img/Airlog_history_co2.png)
+![History_Humidity](img/Airlog_history_humidity.png)
+![History_Temperature](img/Airlog_history_temperature.png)
